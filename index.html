@@ -71,55 +71,55 @@
 }
 
 :root{
-  --bg:#0A0E1A; --surface:rgba(255,255,255,.055); --line:rgba(255,255,255,.09);
-  --ink:#F4F6FF; --muted:#98A2C0; --lime:#D8FF4A; --violet:#7C5CFF;
+  --bg:#0B0A08; --surface:rgba(255,255,255,.055); --line:rgba(255,255,255,.09);
+  --ink:#F8F3E6; --muted:#A99F8C; --lime:#E9B949; --violet:#8A6A2F;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font-family:'Tajawal',system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:"kern"}
 .bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
 .bg span{position:absolute;display:block;border-radius:50%;filter:blur(72px)}
-.bg .a{width:330px;height:330px;background:#5B3BFF;top:-130px;right:-100px;opacity:.55}
-.bg .b{width:260px;height:260px;background:#0EA5A0;top:150px;left:-130px;opacity:.22}
-.bg .c{width:320px;height:320px;background:#D8FF4A;bottom:-80px;right:10px;opacity:.10}
+.bg .a{width:330px;height:330px;background:#7A5A1E;top:-130px;right:-100px;opacity:.55}
+.bg .b{width:260px;height:260px;background:#B07C22;top:150px;left:-130px;opacity:.22}
+.bg .c{width:320px;height:320px;background:#E9B949;bottom:-80px;right:10px;opacity:.10}
 main{position:relative;z-index:1;max-width:480px;margin:0 auto;padding:18px 16px 34px}
 .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
 .brand{display:flex;align-items:center;gap:9px}
 .logo svg{width:19px;height:19px;display:block}
-.logo{width:34px;height:34px;border-radius:11px;background:linear-gradient(150deg,#D8FF4A,#8BE04A);display:grid;place-items:center;color:#0A0E1A;font-weight:800;font-size:19px;line-height:1}
+.logo{width:34px;height:34px;border-radius:11px;background:linear-gradient(150deg,#E9B949,#C08A2E);display:grid;place-items:center;color:#0B0A08;font-weight:800;font-size:19px;line-height:1}
 .brand b{font-size:19px;font-weight:800}
 .stamp{font-size:11.5px;color:var(--muted);border:1px solid var(--line);padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.04)}
 h1{font-size:32px;line-height:1.22;font-weight:800;margin:0 0 12px;letter-spacing:-.4px}
 h1 em{font-style:normal;color:var(--lime)}
 .lede{color:var(--muted);font-size:14px;line-height:1.75;margin:0 0 16px;max-width:36ch}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.chip{font-size:12px;color:#CBD2EA;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:7px 12px;border-radius:999px;display:inline-flex;align-items:center;gap:6px}
+.chip{font-size:12px;color:#E3D9C4;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:7px 12px;border-radius:999px;display:inline-flex;align-items:center;gap:6px}
 .chip i{width:6px;height:6px;border-radius:50%;background:var(--lime);display:block}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:16px;padding:6px;margin-bottom:22px}
 .tabs button{flex:1 1 auto;border:0;background:none;color:var(--muted);font:inherit;font-weight:700;font-size:13px;padding:10px 8px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;cursor:pointer;white-space:nowrap}
 .tabs button b{font-weight:800;font-size:11px;background:rgba(255,255,255,.1);border-radius:999px;padding:2px 7px;color:#E7EBFA}
-.tabs button[aria-selected="true"]{background:var(--lime);color:#0A0E1A}
-.tabs button[aria-selected="true"] b{background:rgba(10,14,26,.16);color:#0A0E1A}
+.tabs button[aria-selected="true"]{background:var(--lime);color:#0B0A08}
+.tabs button[aria-selected="true"] b{background:rgba(10,14,26,.16);color:#0B0A08}
 .sec{display:flex;align-items:center;gap:10px;margin:0 0 12px}
-.sec h2{font-size:12.5px;font-weight:700;color:#C9D0E8;margin:0;white-space:nowrap}
+.sec h2{font-size:12.5px;font-weight:700;color:#D8CDB6;margin:0;white-space:nowrap}
 .sec s{flex:1;height:1px;background:linear-gradient(to left,var(--line),transparent);display:block}
 ul.jobs{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:10px}
 li.job{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px}
-.num{flex:0 0 34px;height:34px;border-radius:11px;background:linear-gradient(150deg,#7C5CFF,#4B2BD6);display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff;direction:ltr}
+.num{flex:0 0 34px;height:34px;border-radius:11px;background:linear-gradient(150deg,#8A6A2F,#5A431A);display:grid;place-items:center;font-weight:800;font-size:14px;color:#fff;direction:ltr}
 .job .body{min-width:0;flex:1}
 .job h3{margin:0 0 5px;font-size:15px;font-weight:700;line-height:1.4;overflow-wrap:anywhere;text-align:right}
 .meta{margin:0 0 9px;font-size:12.5px;color:var(--muted);line-height:1.7;overflow-wrap:anywhere}
 .foot{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .src{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--lime);text-decoration:none}
 .src svg{width:12px;height:12px;flex:0 0 12px}
-.stars{font-size:11.5px;font-weight:700;color:#CBD2EA;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:4px 9px;border-radius:999px;white-space:nowrap}
+.stars{font-size:11.5px;font-weight:700;color:#E3D9C4;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:4px 9px;border-radius:999px;white-space:nowrap}
 .note{border-radius:16px;padding:13px 15px;font-size:12.5px;line-height:1.75;margin-bottom:10px}
 .note b{display:block;margin-bottom:3px;font-size:12.5px}
 .note.coral{background:rgba(255,122,89,.08);border:1px solid rgba(255,122,89,.22);color:#F0D8D2}
 .note.coral b{color:#FFB39E}
-.note.plain{background:rgba(255,255,255,.04);border:1px solid var(--line);color:#B9C1DA}
-.note.plain b{color:#DCE2F4}
-footer{color:#7A83A2;font-size:11.5px;line-height:1.8;text-align:center;margin-top:16px}
+.note.plain{background:rgba(255,255,255,.04);border:1px solid var(--line);color:#CFC4AE}
+.note.plain b{color:#EFE6D2}
+footer{color:#8A8170;font-size:11.5px;line-height:1.8;text-align:center;margin-top:16px}
 </style>
 </head>
 <body>
@@ -161,4 +161,4 @@ footer{color:#7A83A2;font-size:11.5px;line-height:1.8;text-align:center;margin-t
 })();
 </script>
 </body>
-  </html>
+</html>
